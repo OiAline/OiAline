@@ -28,7 +28,7 @@ O projeto une:
 
 ## 🛠 Tecnologias e ferramentas
 
-### Em aprendizado
+### Desenvolvimento
 - Python
 - HTML
 - CSS
@@ -41,10 +41,12 @@ O projeto une:
 - UX Research
 
 ### Engenharia de Software
-- Git & GitHub
+- Git
+- GitHub
 - UML
 - BPMN
 - C4 Model
+- Arquitetura de Sistemas
 
 - ## 🎯 Objetivo
 
