@@ -1,3 +1,4 @@
+![Banner](assets/banner-perfil.png)
 # Oi, eu sou a Aline 👋
 
 Estudante de Análise e Desenvolvimento de Sistemas com foco em UX, prototipagem e construção de produtos digitais.
