@@ -15,16 +15,26 @@ Atualmente desenvolvendo o Lash Your Style (LYS), um aplicativo profissional vol
 
 - ## 🚀 Projeto em destaque
 
+## 🚀 Projetos
+
 ### Lash Your Style (LYS)
+Aplicativo profissional voltado para análise técnica do olhar e construção de mappings personalizados.
 
-Aplicativo profissional criado para auxiliar lash designers na análise do olhar, construção de mapping personalizado e visualização técnica do resultado final.
+🔗 [Ver repositório](https://github.com/OiAline/Lash-Your-Style-APP)
 
-O projeto une:
-- UX Design
-- Prototipagem
-- Engenharia de Software
-- Arquitetura de Sistemas
-- Pensamento de Produto
+---
+
+### Google UX Design
+Documentação, estudos e projetos desenvolvidos durante a certificação Google UX Design.
+
+🔗 [Ver repositório](https://github.com/OiAline/Google-UX-Design)
+
+---
+
+### ADS Faculdade
+Projetos, diagramas, protótipos e atividades práticas desenvolvidas durante a graduação.
+
+🔗 [Ver repositório](https://github.com/OiAline/ADS-Faculdade)
 
 ## 🛠 Tecnologias e ferramentas
 
@@ -48,6 +58,18 @@ O projeto une:
 - C4 Model
 - Arquitetura de Sistemas
 
+## 🚧 Atualmente construindo
+
+- Fluxos completos do app LYS
+- Estruturação técnica do projeto
+- Estudos de UX e arquitetura de sistemas
+- Evolução em front-end e Python
+
 - ## 🎯 Objetivo
 
 Buscando evoluir na área de tecnologia através da construção de projetos reais, unindo desenvolvimento, experiência do usuário e visão de produto.
+
+- ## 🌐 Contato
+
+- LinkedIn: https://www.linkedin.com/in/aline-de-castro-53972b302/
+- Email: byalinedecastro@gmail.com
