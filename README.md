@@ -13,7 +13,6 @@ Atualmente desenvolvendo o Lash Your Style (LYS), um aplicativo profissional vol
 - Arquitetura de Sistemas
 - Modelagem UML e C4
 
-- ## 🚀 Projeto em destaque
 
 ## 🚀 Projetos
 
@@ -65,11 +64,11 @@ Projetos, diagramas, protótipos e atividades práticas desenvolvidas durante a 
 - Estudos de UX e arquitetura de sistemas
 - Evolução em front-end e Python
 
-- ## 🎯 Objetivo
+## 🎯 Objetivo
 
 Buscando evoluir na área de tecnologia através da construção de projetos reais, unindo desenvolvimento, experiência do usuário e visão de produto.
 
-- ## 🌐 Contato
+## 🌐 Contato
 
 - LinkedIn: https://www.linkedin.com/in/aline-de-castro-53972b302/
 - Email: byalinedecastro@gmail.com
